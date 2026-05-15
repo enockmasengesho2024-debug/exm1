@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learning Material</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Learning Material</a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#materials">Materials</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div id="home" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <div class="bg-dark text-white text-center p-5">
+          <h1>Welcome to Learning Material</h1>
+          <p class="lead">
+            A simple learning website that helps students find helpful study resources.
+          </p>
+          <a href="#materials" class="btn btn-light">View Materials</a>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="bg-primary text-white text-center p-5">
+          <h1>Study Smarter</h1>
+          <p class="lead">
+            Find notes, guides, and practice resources to improve your learning.
+          </p>
+          <a href="#about" class="btn btn-light">Learn More</a>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="bg-success text-white text-center p-5">
+          <h1>Build Your Skills</h1>
+          <p class="lead">
+            Learning Material supports students with simple and useful educational content.
+          </p>
+          <a href="#contact" class="btn btn-light">Contact Us</a>
+        </div>
+      </div>
+
+    </div>
+
+    <button
+      class="carousel-control-prev"
+      type="button"
+      data-bs-target="#home"
+      data-bs-slide="prev"
+    >
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button
+      class="carousel-control-next"
+      type="button"
+      data-bs-target="#home"
+      data-bs-slide="next"
+    >
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <section id="materials" class="container my-5">
+  <h2 class="text-center mb-4">Learning Materials</h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow material-card">
+        <div class="card-body">
+          <h5 class="card-title">Study Support</h5>
+          <p class="card-text">
+            Simple learning tools that help students understand lessons clearly and improve step by step.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow material-card">
+        <div class="card-body">
+          <h5 class="card-title">Review Activities</h5>
+          <p class="card-text">
+            Helpful review questions allow students to practice, prepare for quizzes, and build confidence in class.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow material-card">
+        <div class="card-body">
+          <h5 class="card-title">Digital Learning Resources</h5>
+          <p class="card-text">
+            Online links and materials give students extra support for studying at home or at school.
+          </p>
+        </div>
+      </div>
+    </div>
+
+
+
+  </div>
+</section>
+
+  <section id="about" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">About Learning Material</h2>
+      <p class="text-center">
+        Learning Material is an educational website 
+        designed to support students with useful study tools.
+        It provides lesson guides, review activities, 
+        and digital resources to help learners improve their 
+        understanding and succeed in school.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" class="container my-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+
+   <form class="mx-auto contact-form" style="max-width: 600px;">
+  <div class="mb-3">
+    <label for="name" class="form-label">Full Name</label>
+    <input
+      type="text"
+      class="form-control"
+      id="name"
+      placeholder="Enter your full name"
+    />
+  </div>
+
+  <div class="mb-3">
+    <label for="email" class="form-label">Email Address</label>
+    <input
+      type="email"
+      class="form-control"
+      id="email"
+      placeholder="Enter your email"
+    />
+  </div>
+
+  <div class="mb-3">
+    <label for="message" class="form-label">Message</label>
+    <textarea
+      class="form-control"
+      id="message"
+      rows="4"
+      placeholder="Write your message here"
+    ></textarea>
+  </div>
+
+  <p id="formMessage" class="text-success fw-bold"></p>
+
+  <button type="submit" class="btn btn-primary w-10">
+    Send
+  </button>
+</form>
+  </section>
+
+  <footer class="bg-primary text-white text-center py-3">
+    <p class="mb-0">&copy; 2026 Learning Material. All Rights Reserved.</p>
+  </footer>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+  <script src="script.js"></script>
+
+</body>
+</html>
